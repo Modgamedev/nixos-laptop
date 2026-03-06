@@ -1,0 +1,48 @@
+@import "mocha.css";
+
+/* Сброс */
+* {
+  all: unset;
+}
+
+/* Общее */
+window#waybar {
+  font-family: "IosevkaTerm NF Light";
+  font-size: 14px;
+  color: @text;
+}
+
+/* Верхний бар */
+window#waybar.top {
+  background: alpha(@base, 0.98);
+}
+
+/* Модули */
+window#waybar.top .modules-left {
+  padding-left: 5px;
+}
+
+window#waybar.top .modules-right {
+  padding-right: 5px;
+}
+
+/* Состояния */
+#cpu.medium,
+#battery.medium,
+#network.disconnected,
+#memory.medium {
+  color: @yellow;
+}
+
+#cpu.high,
+#memory.high {
+  color: @blue;
+}
+
+#cpu.critical,
+#battery.critical,
+#temperature.critical,
+#network.disabled,
+#memory.critical {
+  color: @red;
+}
